@@ -1,5 +1,7 @@
 # Reading Journal 📚
 
+> 🎓 **Projeto acadêmico — PUCRS**
+
 **Desenvolvido por:** Felipe Zago  
 Aplicação CRUD de um diário de leitura. Projeto elaborado para a disciplina de **Desenvolvimento de Sistemas Frontend**, do curso de **Análise e Desenvolvimento de Sistemas da PUCRS (5° trimestre)**.
 
@@ -23,9 +25,9 @@ Aplicação CRUD de um diário de leitura. Projeto elaborado para a disciplina d
 
 ## ▶️ Como Executar o Projeto
 
-1. Clone este repositório ou descompacte o `.zip`:
+1. Clone este repositório:
    ```bash
-   git clone https://github.com/SeuUsuario/Reading-Journal.git
+   git clone https://github.com/FelipeZag0/reading-journal.git
    ```
 
 2. Clone e execute o back-end necessário:
@@ -37,17 +39,18 @@ Aplicação CRUD de um diário de leitura. Projeto elaborado para a disciplina d
      npm start
      ```
 
-   > **Obs:** A API deve rodar em `http://localhost:5000/`. Caso contrário, altere a URL em `src/services/api/api.js` e nos testes Cypress em `cypress/tests/e2e/*`.
+   > **Obs:** A API deve rodar em `http://localhost:5000/`. Para usar outra URL, copie `.env.example` para `.env` e ajuste `REACT_APP_API_URL` (os testes Cypress em `cypress/tests/e2e/*` usam `http://localhost:5000` fixo).
 
-3. Navegue até a pasta do frontend:
+3. Na pasta deste repositório, instale e execute o frontend:
    ```bash
-   cd exemplos/context-react-project
+   cd reading-journal
+   cp .env.example .env
    npm install
    npm start
    ```
 
 4. Após execução, o resultado esperado é:
-   ![Resultado Esperado](./resultado.gif)
+   ![Resultado Esperado](./readme_assets/gifs/resultado.gif)
 
 ---
 
